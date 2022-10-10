@@ -7,4 +7,5 @@
 - Contributors are added
 - Initial issue is created and assigned to team members
 - Team agreed on Commit guideline
-- Team comminication channel has been decided
+- Team communication channel has been decided
+- Team communicator has been assigned(Omer Ege Ozkaya)

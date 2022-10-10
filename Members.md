@@ -1,12 +1,12 @@
 
 ## Owner
- SWE-574 
+- SWE-574 
 
 ## Contributors
- Fatih Cirakoglu 
- Omer Ege Ozkaya
- Berat Sert
- Baris Karapinar 
+- Fatih Cirakoglu 
+- Omer Ege Ozkaya
+- Berat Sert
+- Baris Karapinar 
 
 ## Observers
- Prof. Dr. Suzan Uskudarli
+- Prof. Dr. Suzan Uskudarli

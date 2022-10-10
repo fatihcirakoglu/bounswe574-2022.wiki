@@ -1,8 +1,11 @@
-# SWE-573 Project WIKI
-This WIKI is used internally to share information about project phases of SWE-573 project.
+# SWE-574 Project WIKI
+This WIKI is used internally to share information about project phases of SWE-574 project.
 
 ### Contributors
- Fatih Cirakoglu  
+- Fatih Cirakoglu 
+- Omer Ege Ozkaya
+- Berat Sert
+- Baris Karapinar 
 
 ### Observers
  Prof. Dr. Suzan Uskudarli  
@@ -10,7 +13,7 @@ This WIKI is used internally to share information about project phases of SWE-57
 
 ```
 $ git clone https://github.com/fatihcirakoglu/bounswe573-2022.wiki.git
-$ cd bounswe573-2022.wiki
+$ cd bounswe574-2022.wiki
 $ git checkout -b your_branch
 Open with VScode, and make some changes, create merge request...
 ```
