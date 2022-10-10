@@ -10,6 +10,9 @@
 #### Project Milestones
 - [Milestone 1]()
 
+#### Team Efforts
+- [Team Efforts](TeamEfforts)
+
 #### Knowledge Base & Research
 - [Git Usage](Gitusage)
 
