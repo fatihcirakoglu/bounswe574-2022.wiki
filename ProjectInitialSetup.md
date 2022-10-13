@@ -45,16 +45,16 @@ In this tutorial, a simple Django application will be created with three pages t
         ``` 
 - Copy your public ssh key to Github via profile settings -> SSH keys page
 
-- Create a repository on Github with a Readme file included with a name eg. bounswe573-2022
+- Create a repository on Github with a Readme file included with a name eg. bounswe574-2022
 
 - Clone your repository on ubuntu environment with below command.
     ``` 
-    $ git clone https://github.com/fatihcirakoglu/bounswe573-2022.wiki.git
+    $ git clone https://github.com/fatihcirakoglu/bounswe574-2022.wiki.git
     ``` 
 
 ## Initialization & Installation 
 In this section, a virtual environment will be created in which Django is installed. Using a virtual environment avoids installing Django into a global Python environment and gives you exact control over the libraries used in an application. By using virtual env, requirements.txt file for our project will easily created for our project development environment.
-- Go to "bounswe573-2022" folder.
+- Go to "bounswe574-2022" folder.
 - Create a project folder like "swe_django", in this folder run below commands to create a virtual environment.
     ``` 
     $ sudo apt-get install python3-venv    # If needed
@@ -63,11 +63,11 @@ In this section, a virtual environment will be created in which Django is instal
 - Activate virtual environment, the environment is activated when the command prompt shows (env) at the beginning.
     ```
     $ pwd
-    /home/fatihc/Desktop/bounswe573-2022/swe_django/env/bin/activate
+    /home/fatihc/Desktop/bounswe574-2022/swe_django/env/bin/activate
 
     $ source env/bin/activate  
 
-    (env) fatihc@fatihc-VirtualBox:~/Desktop/bounswe573-2022$
+    (env) fatihc@fatihc-VirtualBox:~/Desktop/bounswe574-2022$
     ```
 
 - Update pip in the virtual environment by running the following command
@@ -87,7 +87,7 @@ In this section, a virtual environment will be created in which Django is instal
 - Create "src" folder with the same level of "swe_django" folder in the repository.
 - Create django project folder like below.
     ```
-    (env) fatihc@fatihc-VirtualBox:~/Desktop/bounswe573-2022$
+    (env) fatihc@fatihc-VirtualBox:~/Desktop/bounswe574-2022$
     $ django-admin startproject  web_project ../src/
     ```
 This **startproject** command takes your project folder as an input and creates the following within it:
@@ -141,7 +141,7 @@ http://localhost:8000/
 1- Now required django project files are created and server is ready to run our specific application. The application name is **webapp** which will be created.
 ```
 $ pwd
-(env) fatihc@fatihc-VirtualBox:~/Desktop/bounswe573-2022/src$
+(env) fatihc@fatihc-VirtualBox:~/Desktop/bounswe574-2022/src$
 $ python manage.py startapp webapp
 ```
 
@@ -152,7 +152,7 @@ The command creates a folder called **webapp** that contains a number of code fi
 from django.http import HttpResponse
 
 def home(request):
-    return HttpResponse("Hello, this is initial page of swe573 DJango Project!")
+    return HttpResponse("Hello, this is initial page of swe574 DJango Project!")
 ```
 3 - Create a file, webapp/urls.py, with the contents below
 ```
@@ -217,7 +217,7 @@ from django.http import HttpResponse
 
 
 def home(request):
-    return HttpResponse("Hello, this is initial page of Swe573 Django project!")
+    return HttpResponse("Hello, this is initial page of Swe574 Django project!")
 
 def hello_there(request, name):
     return render(
@@ -317,7 +317,7 @@ We need to create our project's own MySql database. To create a database in MySQ
 mysql> CREATE DATABASE webappdb;
 
 #Create the dbuser
-mysql> CREATE USER 'webappdbuser'@'localhost' IDENTIFIED WITH mysql_native_password BY 'swe573.';
+mysql> CREATE USER 'webappdbuser'@'localhost' IDENTIFIED WITH mysql_native_password BY 'swe574.';
 
 #Grant that user has complete access to the database you set up:
 mysql> GRANT ALL ON webappdb.* TO 'webappdbuser'@'localhost';
@@ -335,7 +335,7 @@ $ cat /etc/mysql/webappdb.cnf
 [client]
 database = webappdb
 user = webappdbuser
-password = swe573.
+password = swe574.
 default-character-set = utf8
 
 #Once the file has been edited, you need to restart MySQL for the changes to take effect:
@@ -357,7 +357,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'webappdb',
         'USER': 'webappdbuser',
-        'PASSWORD': 'swe573.',
+        'PASSWORD': 'swe574.',
         'HOST': 'localhost',
         'PORT': '3306',
     }
@@ -389,7 +389,7 @@ pip install -r requirements.txt
 Project folder structure is like below after all these instructions:
 
 ```
-bounswe573-2022
+bounswe574-2022
 ├── README.md
 ├── requirements.txt
 ├── src

@@ -12,7 +12,7 @@ This WIKI is used internally to share information about project phases of SWE-57
 # How to contribute
 
 ```
-$ git clone https://github.com/fatihcirakoglu/bounswe573-2022.wiki.git
+$ git clone https://github.com/fatihcirakoglu/bounswe574-2022.wiki.git
 $ cd bounswe574-2022.wiki
 $ git checkout -b your_branch
 Open with VScode, and make some changes, create merge request...
