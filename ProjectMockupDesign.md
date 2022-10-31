@@ -54,6 +54,7 @@ Equipment: Any computer with a supported browser.
 4. Thomas will see his own user photo.
 5. Thomas will see his created learning spaces
 6. Thomas will see his own joined learning spaces.
+7. Thomas will see his topics of interests.
 
 ### Scenario 5: Thomas rates content.
 1. Thomas navigates a learning space.
