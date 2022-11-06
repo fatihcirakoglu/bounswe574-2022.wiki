@@ -8,7 +8,7 @@
 - [Project Plan](ProjectPlan)
 
 #### Project Milestones
-- [Milestone 1]()
+- [Milestone 1](Milestone1)
 
 #### Team Efforts
 - [Team Efforts](TeamEfforts)
