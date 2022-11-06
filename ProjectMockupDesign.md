@@ -44,7 +44,7 @@ Equipment: Any computer with a supported browser.
 ### Scenario 3: Thomas changes his topics of interest.
 1. Thomas navigates to the Profile Page.
 2. Thomas requests to change the topics of interest.
-3. Navigates to the main page.
+3. Thomas navigates to the main page.
 4. Main page displays updated content according to the new topics of interest.
 
 ### Scenario 4: Thomas visits his profile page.
