@@ -12,6 +12,8 @@ Equipment: Any computer with a supported browser.
 1. Jessica enters the main page of the platform.
 2. Main page displays the most popular hashtags and learning spaces.
 
+![JessicaS1](https://user-images.githubusercontent.com/33651899/200187247-f98588c9-d592-4fe1-bd7a-287ac66e3d01.JPG)
+
 ### Scenario 2: Jessica decide to sign up for the platform.
 1. Jessica enters the website.
 2. Jessica clicks on the Sign up button.
@@ -22,12 +24,17 @@ Equipment: Any computer with a supported browser.
 7. Jessica logins by entering credentials.
 8. Main page displays the most popular hashtags and related learning spaces according to the topics of interests for Jessica.
 
+![JessicaS2](https://user-images.githubusercontent.com/33651899/200187250-211c852e-1f06-46f0-a80e-e2a48bb0d897.JPG)
+![JessicaS22](https://user-images.githubusercontent.com/33651899/200187253-d94e49bd-26af-4f5f-9727-c6edb13c4452.JPG)
+![JessicaS23](https://user-images.githubusercontent.com/33651899/200187255-0231eb22-128c-4609-8d61-ddfe9e9fd81e.JPG)
+![JessicaS24](https://user-images.githubusercontent.com/33651899/200187256-e960edc8-c5c8-4415-8d8b-4c74c7547bf1.JPG)
 ### Scenario 3: Jessica searchs her interested topics.
 1. Jessica writes a keyword in search box and click search button.
 2. Search page displays learning space titles that includes the keyword.
 3. Jessica clicks the detailed search button.
 4. Jessica is able to search in specific areas as: Learning Space Titles, Course Content, Hashtags
 
+![JessicaS3](https://user-images.githubusercontent.com/33651899/200187251-84688878-7e35-47af-8f44-59b5e2487f5d.JPG)
 
 ## Individual 2: Thomas is a logged in user of this site. He loves contributing to learning spaces about sports. He learns better with peers.
 
@@ -37,6 +44,7 @@ Equipment: Any computer with a supported browser.
 3. Thomas starts reading the content of the courses inside learning space. 
 4. While reading the content, Thomas creates an annotation for the familiar information for him, which he knows the source of this information.
 
+![ThomasS1](https://user-images.githubusercontent.com/33651899/200189487-96a9b743-7e06-4e0d-a19d-5f9f0619f2f2.JPG)
 ### Scenario 2: Thomas visits the home page.
 1. Thomas enters the website.
 2. Main page displays the most popular hashtags and related learning spaces according to the topics of interests with highest scores for Thomas.
@@ -47,6 +55,7 @@ Equipment: Any computer with a supported browser.
 3. Thomas navigates to the main page.
 4. Main page displays updated content according to the new topics of interest.
 
+![ThomasS3](https://user-images.githubusercontent.com/33651899/200187257-d7c3ccab-1adf-4af1-99d7-6805fc877ef9.JPG)
 ### Scenario 4: Thomas visits his profile page.
 1. Thomas navigates to the Profile Page.
 2. Thomas will see his own user badge.
@@ -61,10 +70,13 @@ Equipment: Any computer with a supported browser.
 2. Thomas gives a score(1-5) for learning space or course under learning space. 
 3. System updates the score of this learning space.
 
+![ThomasS5](https://user-images.githubusercontent.com/33651899/200187258-00ede25e-0432-4d3c-9a80-af0232331f03.JPG)
 ### Scenario 6: Thomas rates author.
 1. Thomas navigates a learning space.
 2. Thomas gives a score(1-5) for the author of learning space or author of courses under learning space. 
 3. System updates the score of the author.
+
+![ThomasS6](https://user-images.githubusercontent.com/33651899/200187259-0f1c2d00-c718-40ef-9691-cce1b017d521.JPG)
 
 ### Scenario 7: Thomas gets rating from other users.
 1. A Thomas receives some score from different users.
@@ -87,6 +99,7 @@ Equipment: Any computer with a supported browser.
 3. Thomas posts those questions under learning space.
 4. Thomas receives answers for this question from other users.
 
+![ThomasS10](https://user-images.githubusercontent.com/33651899/200187261-174a28de-eb41-4932-bdad-8ee3184f2d37.JPG)
 ### Scenario 11: Thomas deletes the learning space that he created.
 1. Thomas navigates to one his learning spaces.
 2. Thomas clicks delete button.
