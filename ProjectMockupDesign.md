@@ -65,6 +65,8 @@ Equipment: Any computer with a supported browser.
 6. Thomas will see his own joined learning spaces.
 7. Thomas will see his topics of interests.
 
+![ThomasS4](https://user-images.githubusercontent.com/33651899/200190892-fa65bf1f-1487-4ada-a88a-e8511d19d629.JPG)
+
 ### Scenario 5: Thomas rates content.
 1. Thomas navigates a learning space.
 2. Thomas gives a score(1-5) for learning space or course under learning space. 
@@ -83,10 +85,14 @@ Equipment: Any computer with a supported browser.
 2. System will update the score of Thomas. 
 3. If his score is above some threshold, system updates the badge of him.
 
+![ThomasS7](https://user-images.githubusercontent.com/33651899/200190893-bfe369f8-58c3-4197-907a-d62184ebaf82.JPG)
+
 ### Scenario 8: Thomas reports a content.
 1. Thomas reports a content as inconvenient. 
 2. Admin user checks the content of reported course or learning space. 
 3. Admin user removes the content if necessary. 
+
+![ThomasS8](https://user-images.githubusercontent.com/33651899/200190895-de213c53-7b7f-45ac-a0d5-4ba83d0a311d.JPG)
 
 ### Scenario 9: Thomas cancel his membership.
 1. Thomas navigates to his profile page. 
@@ -111,3 +117,5 @@ Equipment: Any computer with a supported browser.
 2. Thomas clicks delete button.
 3. Thomas clicks confirm button.
 4. Platform deletes the course.
+
+![ThomasS12](https://user-images.githubusercontent.com/33651899/200190897-a22e9e64-fdaa-47d3-a47c-845a40683990.JPG)
