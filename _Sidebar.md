@@ -7,6 +7,9 @@
 - [Software Design Model](SoftwareDesignModel)
 - [Project Plan](ProjectPlan)
 
+#### Project Environment
+- [Environment Setup](Environment)
+
 #### Project Milestones
 - [Milestone 1](Milestone1)
 
