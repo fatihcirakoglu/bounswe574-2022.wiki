@@ -121,7 +121,7 @@ Equipment: Any computer with a supported browser.
 4. Platform deletes the learning space.
 
 <img width="796" alt="scenario11_1" src="https://user-images.githubusercontent.com/75334593/202932112-d94a8df6-1000-488c-8f7d-16013b20b5c3.png">
-<img width="807" alt="scenario11_2" src="https://user-images.githubusercontent.com/75334593/202932115-a30371aa-e7e9-4d83-bc6b-45afd232c205.png">
+<img width="807" alt="scenario11_2" src="https://user-images.githubusercontent.com/75334593/202932165-d6261e75-c7da-40da-8c64-1574bd58bc89.png">
 
 
 ### Scenario 12: Thomas deletes the courses under learning space that he created.
