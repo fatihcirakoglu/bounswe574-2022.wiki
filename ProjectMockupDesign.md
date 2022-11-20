@@ -49,6 +49,9 @@ Equipment: Any computer with a supported browser.
 1. Thomas enters the website.
 2. Main page displays the most popular hashtags and related learning spaces according to the topics of interests with highest scores for Thomas.
 
+<img width="922" alt="scenario2" src="https://user-images.githubusercontent.com/75334593/202932067-38b0fcc0-b473-4ed0-86a3-55883be90132.png">
+
+
 ### Scenario 3: Thomas changes his topics of interest.
 1. Thomas navigates to the Profile Page.
 2. Thomas requests to change the topics of interest.
@@ -99,6 +102,11 @@ Equipment: Any computer with a supported browser.
 2. Thomas clicks cancel membership button. 
 3. System logouts him and deactivates his membership.
 
+<img width="807" alt="scenario9_1" src="https://user-images.githubusercontent.com/75334593/202932088-b02f0211-84e5-4c31-923b-9d82db3d2427.png">
+<img width="805" alt="scenario9_2" src="https://user-images.githubusercontent.com/75334593/202932092-06f2c7db-7404-480e-acdf-58cc34f7620c.png">
+<img width="805" alt="scenario9_3" src="https://user-images.githubusercontent.com/75334593/202932100-6621f083-a64c-43aa-95d8-69fab56b5bc7.png">
+
+
 ### Scenario 10: Thomas creates questionnaire in the learning space.
 1. Thomas navigates to a learning space.
 2. Thomas lists some questions about the content.
@@ -111,6 +119,10 @@ Equipment: Any computer with a supported browser.
 2. Thomas clicks delete button.
 3. Thomas clicks confirm button.
 4. Platform deletes the learning space.
+
+<img width="796" alt="scenario11_1" src="https://user-images.githubusercontent.com/75334593/202932112-d94a8df6-1000-488c-8f7d-16013b20b5c3.png">
+<img width="807" alt="scenario11_2" src="https://user-images.githubusercontent.com/75334593/202932115-a30371aa-e7e9-4d83-bc6b-45afd232c205.png">
+
 
 ### Scenario 12: Thomas deletes the courses under learning space that he created.
 1. Thomas navigates to one his courses.
