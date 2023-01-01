@@ -26,4 +26,10 @@ Open with VScode, and make some changes, create merge request...
 [DJango Training](https://www.youtube.com/watch?v=F5mRW0jo-U4)
 
 
+# Final Deliverables
+| Name | URL |
+|-|-|
+Final Report|https://github.com/fatihcirakoglu/bounswe574-2022/tree/master/final-deliverables
+Source Code|https://github.com/fatihcirakoglu/bounswe574-2022
+
 
