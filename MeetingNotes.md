@@ -76,3 +76,32 @@
 - Change Post with Resource in web ui .
 - Remove Debug mode of application. 
 - Use develop branch for pull requests, merge required 
+
+## Meeting#9 (5.12.2022)
+- Web Annotation Research and Discussion
+- Discussion about where and when to demand qcode inputs from users
+- Research Django dynamic forms for interactive Wikidata Entity Selection
+- Create new model to store search results in Wikidata.
+- Annotorious Reviewed.
+ 
+## Meeting#10 (12.12.2022)
+- PoC Presentation of Annotations (Frontend - Backend - Elastic Storage)
+- Discussions about architecture and multilayered annotation storage and retrieval
+- Multiple database integration to the web service
+- Dockerize the multiple engined structure to the VM instance
+- Discussion about CORS problem.
+ 
+## Meeting#11 (19.12.2022)
+- Discussion about CORS problem
+- Disable CORS from Web Browser
+- Discussion about Annotation Model
+- Worked on Annotation Model to be complaint with Annotation Model
+- PoC in local environment
+ 
+## Meeting#12 (26.12.2022)
+- CORS settings have been made in Django with changing cors header package itself.
+- Reset all databases to work on 
+- Merge Recommendation Engine to develop branch.
+- Merge Annotation to develop branch.
+- Create release in master branch.
+- Worked on final deliverables.
